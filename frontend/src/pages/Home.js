@@ -151,6 +151,28 @@ export const Home = () => {
         </div>
       </section>
 
+      {/* Deployment Notice */}
+      <section className="bg-amber-50 border-y border-amber-200">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12 py-4">
+          <div className="flex items-start gap-3">
+            <div className="text-amber-600 text-lg">ℹ️</div>
+            <div>
+              <h3 className="font-semibold text-amber-900">
+                Demonstration Environment
+              </h3>
+              <p className="text-sm text-amber-800 mt-1">
+                This deployment currently hosts the frontend application only.
+                Features that depend on backend services—including user
+                authentication, data retrieval, vehicle management, bookings,
+                and other server-side operations—may be unavailable or may not
+                function as expected. The interface is provided for
+                demonstration and evaluation purposes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
       {/* Features Section */}
       <section className="py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">

@@ -1,0 +1,12 @@
+/* Custom App styles */
+
+.App {
+  min-height: 100vh;
+}
+
+/* Remove default app header styles */
+.App-logo,
+.App-header,
+.App-link {
+  display: none;
+}

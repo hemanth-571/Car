@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Car/static/css/main.7d52f253.css",
+    "main.js": "/Car/static/js/main.b5e244f4.js",
+    "index.html": "/Car/index.html",
+    "main.7d52f253.css.map": "/Car/static/css/main.7d52f253.css.map",
+    "main.b5e244f4.js.map": "/Car/static/js/main.b5e244f4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7d52f253.css",
+    "static/js/main.b5e244f4.js"
+  ]
+}
